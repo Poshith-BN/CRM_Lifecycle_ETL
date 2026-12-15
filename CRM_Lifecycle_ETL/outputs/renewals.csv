@@ -1,0 +1,10 @@
+lead_id,email,phone,source,score,lifecycle_stage,team,priority,reason,lifetime_value,as_of_date
+L0031,chloe.kapoor@zen-health-58.example.com,,Paid Search,43,Customer - Renewal,Renewals,P1,Contract ends within 60 days,60000.0,2026-11-16
+L0212,lucas.silva@apex-studio-70.example.com,,Paid Search,38,Customer - Renewal,Renewals,P1,Contract ends within 60 days,12000.0,2026-11-16
+L0093,kabir.patel@bright-mobility-56.example.com,,Referral,35,Customer - Renewal,Renewals,P1,Contract ends within 60 days,12000.0,2026-11-16
+L0138,hana.sharma@pioneer-logistics-62.example.com,,Paid Search,35,Customer - Renewal,Renewals,P1,Contract ends within 60 days,12000.0,2026-11-16
+L0174,omar.rossi@bright-systems-74.example.com,,Website,26,Customer - Renewal,Renewals,P1,Contract ends within 60 days,5000.0,2026-11-16
+L0121,omar.singh@nova-retail-97.example.com,919881202356,Partner,20,Customer - Renewal,Renewals,P1,Contract ends within 60 days,12000.0,2026-11-16
+L0021,aarav.silva@orbit-foods-7.example.com,,Trade Show,18,Customer - Renewal,Renewals,P1,Contract ends within 60 days,60000.0,2026-11-16
+L0019,lucas.khan@north-logistics-22.example.com,,Partner,15,Customer - Renewal,Renewals,P1,Contract ends within 60 days,120000.0,2026-11-16
+L0066,zara.smith@bright-logistics-28.example.com,,Trade Show,4,Customer - Renewal,Renewals,P1,Contract ends within 60 days,5000.0,2026-11-16

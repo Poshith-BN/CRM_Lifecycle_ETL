@@ -1,0 +1,15 @@
+test_amount (test_pipeline.CleaningTests.test_amount) ... ok
+test_date (test_pipeline.CleaningTests.test_date) ... ok
+test_email (test_pipeline.CleaningTests.test_email) ... ok
+test_phone (test_pipeline.CleaningTests.test_phone) ... ok
+test_dormant (test_pipeline.RoutingTests.test_dormant) ... ok
+test_enterprise (test_pipeline.RoutingTests.test_enterprise) ... ok
+test_lapsed (test_pipeline.RoutingTests.test_lapsed) ... ok
+test_onboarding (test_pipeline.RoutingTests.test_onboarding) ... ok
+test_renewal (test_pipeline.RoutingTests.test_renewal) ... ok
+test_service_over_renewal (test_pipeline.RoutingTests.test_service_over_renewal) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

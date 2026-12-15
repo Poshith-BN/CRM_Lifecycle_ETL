@@ -1,0 +1,23 @@
+INFO leads extracted: 259
+INFO activities extracted: 963
+INFO opportunities extracted: 99
+INFO orders extracted: 68
+INFO tickets extracted: 82
+INFO leads loaded: 240
+INFO activities loaded: 942
+INFO opportunities loaded: 99
+INFO orders loaded: 66
+INFO tickets loaded: 81
+INFO routing loaded: 240
+INFO lead_mapping loaded: 250
+INFO rejects loaded: 172
+INFO Inside Sales queue: 31
+INFO Enterprise Sales queue: 18
+INFO Customer Success (Onboarding) queue: 14
+INFO Service queue: 14
+INFO Renewals queue: 9
+INFO Win-back queue: 33
+INFO Account Management queue: 10
+INFO Marketing Nurture queue: 101
+INFO Reactivation queue: 10
+INFO Reject audit actions: {'retained': 129, 'quarantined': 33, 'merged': 10}

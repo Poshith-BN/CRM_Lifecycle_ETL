@@ -1,0 +1,11 @@
+lead_id,email,phone,source,score,lifecycle_stage,team,priority,reason,lifetime_value,as_of_date
+L0058,omar.iyer@zen-retail-23.example.com,,Webinar,30,Customer - Active,Account Management,P3,Active customer,48000.0,2026-11-16
+L0064,dev.silva@summit-works-27.example.com,2155554470,Webinar,27,Customer - Active,Account Management,P3,Active customer,12000.0,2026-11-16
+L0148,maya.singh@bright-studio-14.example.com,,Website,27,Customer - Active,Account Management,P3,Active customer,48000.0,2026-11-16
+L0006,noah.brown@cedar-foods-87.example.com,,Referral,23,Customer - Active,Account Management,P3,Active customer,120000.0,2026-11-16
+L0182,zara.walker@bright-studio-5.example.com,,Webinar,22,Customer - Active,Account Management,P3,Active customer,12000.0,2026-11-16
+L0032,omar.costa@apex-systems-48.example.com,919873655158,Outbound,10,Customer - Active,Account Management,P3,Active customer,5000.0,2026-11-16
+L0168,lucas.muller@pioneer-foods-68.example.com,919838058347,Website,3,Customer - Active,Account Management,P3,Active customer,120000.0,2026-11-16
+L0022,arjun.khan@north-systems-99.example.com,919855617282,Trade Show,2,Customer - Active,Account Management,P3,Active customer,12000.0,2026-11-16
+L0041,zara.costa@zen-works-9.example.com,919877085942,Partner,2,Customer - Active,Account Management,P3,Active customer,60000.0,2026-11-16
+L0102,emma.brown@bright-mobility-34.example.com,,Paid Search,2,Customer - Active,Account Management,P3,Active customer,120000.0,2026-11-16
